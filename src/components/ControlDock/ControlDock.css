@@ -1,0 +1,18 @@
+.control-dock {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.control-dock-row {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.control-btn {
+  flex: 1 1 5.5rem;
+  max-width: 9.5rem;
+}
